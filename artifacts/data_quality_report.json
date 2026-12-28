@@ -1,0 +1,35 @@
+{
+  "initial_rows": 6018,
+  "columns": 30,
+  "missing_before": {
+    "total_charges": {
+      "count": 112,
+      "pct": 1.86
+    },
+    "nps_score": {
+      "count": 218,
+      "pct": 3.62
+    },
+    "avg_monthly_usage_index": {
+      "count": 151,
+      "pct": 2.51
+    },
+    "churned": {
+      "count": 4,
+      "pct": 0.07
+    }
+  },
+  "duplicates_dropped": 18,
+  "null_target_dropped": 4,
+  "invalid_monthly_charges_dropped": 6,
+  "invalid_health_score_dropped": 4,
+  "clean_rows": 5986,
+  "rows_removed_total": 32,
+  "churn_rate_pct": 23.49,
+  "imputation_notes": {
+    "nps_score": "Median imputed inside sklearn ColumnTransformer (fit on train only) + missingness indicator flag.",
+    "avg_monthly_usage_index": "Median imputed inside sklearn ColumnTransformer (fit on train only) + missingness indicator flag.",
+    "total_charges": "Median imputed inside sklearn ColumnTransformer (tenure=0 new signups) + missingness indicator flag."
+  },
+  "output_csv": "data\\raw_customers_dirty.csv"
+}

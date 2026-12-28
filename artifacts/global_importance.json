@@ -1,0 +1,314 @@
+{
+  "features": [
+    {
+      "feature": "engagement_index",
+      "label": "Engagement Index",
+      "xgb_mean_abs_shap": 0.7279,
+      "lr_coef_signed": -0.4179,
+      "hybrid_importance_pct": 12.62,
+      "direction": "Reduces Risk"
+    },
+    {
+      "feature": "health_score",
+      "label": "Health Score",
+      "xgb_mean_abs_shap": 0.56113,
+      "lr_coef_signed": -0.6396,
+      "hybrid_importance_pct": 11.66,
+      "direction": "Reduces Risk"
+    },
+    {
+      "feature": "nps_score",
+      "label": "NPS Score (0-10)",
+      "xgb_mean_abs_shap": 0.28626,
+      "lr_coef_signed": -0.4242,
+      "hybrid_importance_pct": 6.63,
+      "direction": "Reduces Risk"
+    },
+    {
+      "feature": "tenure_months",
+      "label": "Tenure (months)",
+      "xgb_mean_abs_shap": 0.20891,
+      "lr_coef_signed": -0.5897,
+      "hybrid_importance_pct": 6.59,
+      "direction": "Reduces Risk"
+    },
+    {
+      "feature": "contract_type",
+      "label": "Contract Type",
+      "xgb_mean_abs_shap": 0.16925,
+      "lr_coef_signed": -0.6629,
+      "hybrid_importance_pct": 5.99,
+      "direction": "Reduces Risk"
+    },
+    {
+      "feature": "usage_trend_3m_pct",
+      "label": "3M Usage Trend (%)",
+      "xgb_mean_abs_shap": 0.20155,
+      "lr_coef_signed": -0.3273,
+      "hybrid_importance_pct": 4.83,
+      "direction": "Reduces Risk"
+    },
+    {
+      "feature": "contract_risk_flag",
+      "label": "Month-to-Month Risk Flag",
+      "xgb_mean_abs_shap": 0.21177,
+      "lr_coef_signed": 0.2158,
+      "hybrid_importance_pct": 4.57,
+      "direction": "Increases Risk"
+    },
+    {
+      "feature": "avg_resolution_hours",
+      "label": "Avg Resolution Time (hrs)",
+      "xgb_mean_abs_shap": 0.23264,
+      "lr_coef_signed": 0.1639,
+      "hybrid_importance_pct": 4.16,
+      "direction": "Increases Risk"
+    },
+    {
+      "feature": "payment_failures_90d",
+      "label": "Payment Failures (90d)",
+      "xgb_mean_abs_shap": 0.1037,
+      "lr_coef_signed": 0.3838,
+      "hybrid_importance_pct": 3.98,
+      "direction": "Increases Risk"
+    },
+    {
+      "feature": "support_tickets_90d",
+      "label": "Support Tickets (90d)",
+      "xgb_mean_abs_shap": 0.17377,
+      "lr_coef_signed": 0.189,
+      "hybrid_importance_pct": 3.47,
+      "direction": "Increases Risk"
+    },
+    {
+      "feature": "service_type",
+      "label": "Service Vertical",
+      "xgb_mean_abs_shap": 0.15066,
+      "lr_coef_signed": 0.3384,
+      "hybrid_importance_pct": 3.22,
+      "direction": "Increases Risk"
+    },
+    {
+      "feature": "days_to_renewal",
+      "label": "Days to Renewal",
+      "xgb_mean_abs_shap": 0.19122,
+      "lr_coef_signed": 0.0675,
+      "hybrid_importance_pct": 3.07,
+      "direction": "Increases Risk"
+    },
+    {
+      "feature": "seat_utilization_pct",
+      "label": "Plan / Seat Utilization (%)",
+      "xgb_mean_abs_shap": 0.12109,
+      "lr_coef_signed": -0.1845,
+      "hybrid_importance_pct": 2.86,
+      "direction": "Reduces Risk"
+    },
+    {
+      "feature": "payment_failure_rate",
+      "label": "Payment Failure Rate",
+      "xgb_mean_abs_shap": 0.19556,
+      "lr_coef_signed": -0.0267,
+      "hybrid_importance_pct": 2.77,
+      "direction": "Reduces Risk"
+    },
+    {
+      "feature": "multi_product_count",
+      "label": "Bundled Products",
+      "xgb_mean_abs_shap": 0.10088,
+      "lr_coef_signed": -0.2211,
+      "hybrid_importance_pct": 2.69,
+      "direction": "Reduces Risk"
+    },
+    {
+      "feature": "price_increase_last_6m",
+      "label": "Recent Price Increase",
+      "xgb_mean_abs_shap": 0.07466,
+      "lr_coef_signed": 0.1702,
+      "hybrid_importance_pct": 2.01,
+      "direction": "Increases Risk"
+    },
+    {
+      "feature": "region",
+      "label": "Region",
+      "xgb_mean_abs_shap": 0.0741,
+      "lr_coef_signed": 0.202,
+      "hybrid_importance_pct": 1.84,
+      "direction": "Increases Risk"
+    },
+    {
+      "feature": "monthly_charges",
+      "label": "Monthly Charges ($)",
+      "xgb_mean_abs_shap": 0.07232,
+      "lr_coef_signed": -0.1654,
+      "hybrid_importance_pct": 1.78,
+      "direction": "Reduces Risk"
+    },
+    {
+      "feature": "tickets_per_month",
+      "label": "Tickets per Month",
+      "xgb_mean_abs_shap": 0.04236,
+      "lr_coef_signed": 0.1888,
+      "hybrid_importance_pct": 1.69,
+      "direction": "Increases Risk"
+    },
+    {
+      "feature": "tech_support_addon",
+      "label": "Priority Tech Support",
+      "xgb_mean_abs_shap": 0.06234,
+      "lr_coef_signed": -0.0773,
+      "hybrid_importance_pct": 1.44,
+      "direction": "Reduces Risk"
+    },
+    {
+      "feature": "charge_to_tenure_ratio",
+      "label": "Price-to-Tenure Ratio",
+      "xgb_mean_abs_shap": 0.06195,
+      "lr_coef_signed": -0.1268,
+      "hybrid_importance_pct": 1.43,
+      "direction": "Reduces Risk"
+    },
+    {
+      "feature": "payment_method",
+      "label": "Payment Method",
+      "xgb_mean_abs_shap": 0.057,
+      "lr_coef_signed": 0.1208,
+      "hybrid_importance_pct": 1.37,
+      "direction": "Increases Risk"
+    },
+    {
+      "feature": "segment",
+      "label": "Segment",
+      "xgb_mean_abs_shap": 0.02135,
+      "lr_coef_signed": 0.1827,
+      "hybrid_importance_pct": 1.33,
+      "direction": "Increases Risk"
+    },
+    {
+      "feature": "days_since_last_login",
+      "label": "Days Since Last Login",
+      "xgb_mean_abs_shap": 0.07354,
+      "lr_coef_signed": -0.0624,
+      "hybrid_importance_pct": 1.32,
+      "direction": "Reduces Risk"
+    },
+    {
+      "feature": "total_charges",
+      "label": "Total Charges ($)",
+      "xgb_mean_abs_shap": 0.03974,
+      "lr_coef_signed": 0.1821,
+      "hybrid_importance_pct": 1.31,
+      "direction": "Increases Risk"
+    },
+    {
+      "feature": "usage_per_dollar",
+      "label": "Usage per Dollar",
+      "xgb_mean_abs_shap": 0.04221,
+      "lr_coef_signed": 0.1051,
+      "hybrid_importance_pct": 1.23,
+      "direction": "Increases Risk"
+    },
+    {
+      "feature": "autopay_enabled",
+      "label": "Auto-Pay Enabled",
+      "xgb_mean_abs_shap": 0.04107,
+      "lr_coef_signed": -0.0562,
+      "hybrid_importance_pct": 0.97,
+      "direction": "Reduces Risk"
+    },
+    {
+      "feature": "avg_monthly_usage_index",
+      "label": "Monthly Usage Index",
+      "xgb_mean_abs_shap": 0.05836,
+      "lr_coef_signed": -0.0081,
+      "hybrid_importance_pct": 0.84,
+      "direction": "Reduces Risk"
+    },
+    {
+      "feature": "security_backup_addon",
+      "label": "Security / Add-On Pack",
+      "xgb_mean_abs_shap": 0.02637,
+      "lr_coef_signed": -0.0598,
+      "hybrid_importance_pct": 0.81,
+      "direction": "Reduces Risk"
+    },
+    {
+      "feature": "autopay_protection_flag",
+      "label": "Auto-Pay Protection",
+      "xgb_mean_abs_shap": 0.02816,
+      "lr_coef_signed": 0.0211,
+      "hybrid_importance_pct": 0.54,
+      "direction": "Increases Risk"
+    },
+    {
+      "feature": "total_charges_missing",
+      "label": "Total Charges Missing Flag",
+      "xgb_mean_abs_shap": 0.0,
+      "lr_coef_signed": 0.1672,
+      "hybrid_importance_pct": 0.4,
+      "direction": "Increases Risk"
+    },
+    {
+      "feature": "plan_tier",
+      "label": "Plan Tier",
+      "xgb_mean_abs_shap": 0.00925,
+      "lr_coef_signed": 0.0208,
+      "hybrid_importance_pct": 0.34,
+      "direction": "Increases Risk"
+    },
+    {
+      "feature": "nps_score_missing",
+      "label": "NPS Missing Flag",
+      "xgb_mean_abs_shap": 0.0012,
+      "lr_coef_signed": 0.0644,
+      "hybrid_importance_pct": 0.2,
+      "direction": "Increases Risk"
+    },
+    {
+      "feature": "usage_index_missing",
+      "label": "Usage Missing Flag",
+      "xgb_mean_abs_shap": 0.0,
+      "lr_coef_signed": -0.0146,
+      "hybrid_importance_pct": 0.04,
+      "direction": "Reduces Risk"
+    }
+  ],
+  "callout_drivers": [
+    {
+      "feature": "contract_type",
+      "label": "Contract Type",
+      "weight": -0.663,
+      "abs_w": 0.662861652026958
+    },
+    {
+      "feature": "health_score",
+      "label": "Health Score",
+      "weight": -0.64,
+      "abs_w": 0.6395888805643707
+    },
+    {
+      "feature": "tenure_months",
+      "label": "Tenure (months)",
+      "weight": -0.59,
+      "abs_w": 0.5897161101281184
+    },
+    {
+      "feature": "nps_score",
+      "label": "NPS Score (0-10)",
+      "weight": -0.424,
+      "abs_w": 0.42422321187640394
+    },
+    {
+      "feature": "engagement_index",
+      "label": "Engagement Index",
+      "weight": -0.418,
+      "abs_w": 0.4179017866923716
+    },
+    {
+      "feature": "payment_failures_90d",
+      "label": "Payment Failures (90d)",
+      "weight": 0.384,
+      "abs_w": 0.38379164283453665
+    }
+  ]
+}
